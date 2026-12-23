@@ -640,7 +640,7 @@ body.modal-open{overflow:hidden}
       </details>
       <details class="reveal">
         <summary>Is warranty included?</summary>
-        <p>Most plans include <strong>replacement / warranty support</strong>, and the period is shown on each tool — for example 20 days on Kling AI, HeyGen and Higgsfield, 25 days on CapCut Pro monthly &amp; Ultra plans, vidIQ, Semrush and YouTube Premium, <strong>1-year warranty on the CapCut Pro 12-month plan</strong>, 6 months on Coursera, and full warranty support on the VPN and Adobe plans.</p>
+        <p>Most plans include <strong>replacement / warranty support</strong>, and the period is shown on each tool — for example 20 days on Kling AI, HeyGen and Higgsfield, 25 days on CapCut Pro monthly &amp; Ultra plans, vidIQ, Semrush and YouTube Premium, 6 months on Coursera, and full warranty support on the VPN and Adobe plans.</p>
       </details>
       <details class="reveal">
         <summary>What is the difference between private, shared and extension access?</summary>
@@ -731,11 +731,7 @@ var TOOLS = [
           features:["NEW Seedance 2.6 AI Video Generation","18,000 AI Credits","All Premium Effects & Templates","Auto Captions & AI Captions","Background Removal & Changer","4K Export · No Watermark","25-Day Replacement / Warranty"]},
          {label:"CapCut Pro Ultra Seedance 2.6 — 53,486 AI Credits", t:"Ultra · 53,486", s:"Seedance 2.6 · AI Credits · 2 Devices", badge:"Seedance 2.6", price:10499, note:"Ultra Seedance 2.6 · 53,486 Credits · 2 Devices", warranty:"25-Day Replacement / Warranty",
           summary:"Top Ultra plan with the new Seedance 2.6 AI video model and 53,486 AI credits, 2-device login, plus all CapCut Pro premium editing features.",
-          features:["NEW Seedance 2.6 AI Video Generation","53,486 AI Credits","2 Devices Login Supported","All Premium Effects & Templates","Auto Captions & AI Captions","Background Removal & Changer","4K Export · No Watermark","25-Day Replacement / Warranty"]},
-         {label:"12 Months — Maximum 2 Devices · 1-Year Warranty", t:"12 Months", s:"Private · Maximum 2 Devices · 1-Year Warranty", badge:"1-Year Warranty", wide:true, price:2499, note:"12 Months · Max 2 Devices · 1-Year Warranty", warranty:"1-Year Replacement / Warranty",
-          summary:"All premium editing features for a full year — effects, transitions, captions, background removal, 4K export with no watermark and more. Maximum 2 devices login supported, with 1-year replacement / warranty.",
-          features:["All Premium Effects","Pro Transitions & Filters","Auto Captions","AI Captions","Background Removal","Background Changer","4K Video Export","No Watermark","Premium Templates","Premium Fonts & Stickers","Motion Blur","Keyframe Animation","Speed Curve","Noise Reduction","Voice Enhancement","Body Effects & Retouch","Premium Music & Sounds","Advanced Color Grading","All Other Available Pro Features","1-Year Replacement / Warranty"],
-          excluded:["Text to Speech Not Available","AI Video Generation Not Available"]}],
+          features:["NEW Seedance 2.6 AI Video Generation","53,486 AI Credits","2 Devices Login Supported","All Premium Effects & Templates","Auto Captions & AI Captions","Background Removal & Changer","4K Export · No Watermark","25-Day Replacement / Warranty"]}],
   warranty:"25-Day Replacement / Warranty" },
 
 { id:"kling", name:"Kling AI", cat:"AI Video", cats:["video"], accent:"#f59e0b",
@@ -997,7 +993,7 @@ function planPickerHTML(tool, selected){
     '<div class="plan-grid plans-' + tool.plans.length + '" role="radiogroup" aria-label="' + esc(tool.name) + ' plans">' + opts + "</div></div>";
 }
 
-/* Plans with their own feature list (e.g. CapCut Pro 12 Months) show a
+/* Plans with their own feature list (e.g. CapCut Pro Ultra) show a
    summary on the card and the full included / not-included list in Details. */
 function planDetailInner(plan){
   if(!plan.features) return "";
