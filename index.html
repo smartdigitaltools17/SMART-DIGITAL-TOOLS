@@ -65,6 +65,32 @@ header,main,footer{position:relative;z-index:1}
 ::-webkit-scrollbar{width:11px}::-webkit-scrollbar-track{background:#070d17}
 ::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--violet),var(--pink));border-radius:99px;border:2px solid #070d17}
 
+/* Quaid-e-Azam Day offer banner */
+.offer-banner{position:relative;z-index:1;text-align:center;color:#fff;
+  padding:12px 16px 13px;border-bottom:2px solid var(--yellow);
+  background:linear-gradient(92deg,#01351a,#046a38 52%,#01411c)}
+.offer-banner strong{font-family:"Sora","Manrope",sans-serif;font-weight:800;
+  font-size:clamp(1rem,2.8vw,1.22rem);letter-spacing:.01em;line-height:1.3}
+.offer-banner .offer-time{color:var(--yellow);white-space:nowrap}
+.offer-banner small{display:block;margin-top:3px;color:#d7f5e3;font-weight:700;font-size:.87rem}
+/* struck-through regular price beside today's offer price */
+.old-price{color:var(--faint);text-decoration:line-through;text-decoration-color:#f43f5e;
+  text-decoration-thickness:2.5px;font-size:.58em;font-weight:800;margin-right:.16em;vertical-align:.1em}
+.po-old{color:var(--faint);text-decoration:line-through;text-decoration-color:#f43f5e;
+  text-decoration-thickness:2px;font-family:"Manrope",sans-serif;font-size:.8rem;font-weight:800;
+  margin-right:6px;vertical-align:2px}
+.plan-opt .po-price.has-old{font-size:1.12rem}
+@media(max-width:430px){
+  .plan-opt .po-price.has-old{font-size:1.06rem}
+  .plan-opt .po-price.has-old small{display:inline-block;margin:0 4px 2px 0}
+  .plan-opt .po-price.has-old .po-old{margin-right:0}
+  .plan-opt .po-price.has-old .po-new{display:block}
+}
+.pay-label .offer-word{color:#34d399}
+.faq s{color:var(--faint);text-decoration:line-through;text-decoration-color:#f43f5e;text-decoration-thickness:2px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+  clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
 /* header */
 header{position:sticky;top:0;z-index:50;background:rgba(4,6,10,.94);border-bottom:2px solid var(--line-soft);transition:box-shadow .3s}
 header.scrolled{box-shadow:0 8px 0 rgba(0,0,0,.35)}
@@ -492,6 +518,11 @@ body.modal-open{overflow:hidden}
 <div id="scroll-progress" aria-hidden="true"></div>
 <div class="bg-fx" aria-hidden="true"><canvas id="bg-canvas"></canvas></div>
 
+<div class="offer-banner" role="note">
+  <strong>🇵🇰 Quaid-e-Azam Day — Limited Time Offer! <span class="offer-time">Aaj raat 11:59 tak</span></strong>
+  <small>Discount prices live hain — purani price par line, nayi offer price saath. 11:59 ke baad regular prices wapas.</small>
+</div>
+
 <header id="site-header">
   <div class="wrap nav">
     <a class="brand" href="#top" aria-label="Smart Digital Tools — home">
@@ -534,7 +565,7 @@ body.modal-open{overflow:hidden}
     <div class="sec-head">
       <span class="kicker">Our catalog</span>
       <h2>Tools &amp; Prices</h2>
-      <p>Every tool has its own setup — tap <strong>Details</strong> to see which model it runs, what it is best for, and how you will use it. Latest updates included: <strong>Kling 4.5</strong>, <strong>CapCut Ultra Seedance 2.6</strong> and <strong>ChatGPT GPT-6.3 with Codex &amp; all plugins</strong>. Pick a plan, then order in one tap on WhatsApp.</p>
+      <p>Every tool has its own setup — tap <strong>Details</strong> to see which model it runs, what it is best for, and how you will use it. Latest updates included: <strong>Kling 4.5</strong>, <strong>CapCut Ultra Seedance 2.6</strong> and <strong>ChatGPT GPT-6.3 with Codex &amp; all plugins</strong>. Pick a plan, then order in one tap on WhatsApp. <strong>🇵🇰 Quaid-e-Azam Day offer:</strong> discounted plans show the old price struck through beside today's price — today only, until 11:59 PM tonight.</p>
     </div>
 
     <div class="controls">
@@ -635,6 +666,10 @@ body.modal-open{overflow:hidden}
     </div>
     <div class="faq">
       <details class="reveal">
+        <summary>🇵🇰 Quaid-e-Azam Day offer — how long is it valid?</summary>
+        <p>Today only, until <strong>11:59 PM tonight</strong>. Offer prices are shown with the old price struck through — for example ChatGPT Plus Shared is <s>PKR 649</s> <strong>PKR 599</strong> today, and CapCut Pro 500 Credits is <s>PKR 449</s> <strong>PKR 399</strong>. After 11:59 PM, regular prices apply again, so order on WhatsApp at <strong>03046994791</strong> today to lock in the offer price.</p>
+      </details>
+      <details class="reveal">
         <summary>How do I place an order?</summary>
         <p>Choose a plan and tap <strong>Order</strong> — WhatsApp opens with your order message ready to send to <strong>03046994791</strong>. We then confirm availability and share the payment details.</p>
       </details>
@@ -644,7 +679,7 @@ body.modal-open{overflow:hidden}
       </details>
       <details class="reveal">
         <summary>What is the difference between private, shared and extension access?</summary>
-        <p><strong>Private</strong> means the account or activation is yours alone (for example CapCut Pro, or NordVPN on your personal email). <strong>Shared</strong> plans cost less and access is shared with other users — ChatGPT Plus offers both, so you can start shared from PKR 649 or go private. <strong>Extension-based</strong> access (Semrush, Veo 3) works through a browser extension we help you set up.</p>
+        <p><strong>Private</strong> means the account or activation is yours alone (for example CapCut Pro, or NordVPN on your personal email). <strong>Shared</strong> plans cost less and access is shared with other users — ChatGPT Plus offers both, so in today's Quaid-e-Azam Day offer you can start shared from <s>PKR 649</s> <strong>PKR 599</strong>, or go private from <s>PKR 2,799</s> <strong>PKR 2,499</strong>. <strong>Extension-based</strong> access (Semrush, Veo 3) works through a browser extension we help you set up.</p>
       </details>
       <details class="reveal">
         <summary>Which AI video tool should I choose?</summary>
@@ -711,11 +746,9 @@ var TOOLS = [
   desc:"OpenAI's premium assistant with the latest GPT-6.3 model, Codex for coding and all plugins & connectors included. Plus gives far higher limits than Free, deeper reasoning for hard questions, and tools for research, images, voice and code.",
   features:["NEW GPT-6.3 model — latest flagship with much higher limits","Codex coding agent — write, debug and build full projects","All plugins & connectors included for connected workflows","Deep Research and web search with sources","Reasoning mode for maths, coding and complex questions","Image generation, file analysis and Advanced Voice","Projects, memory, tasks and custom GPTs"],
   setup:["Sign in to your shared or private account on web or app","Use GPT-6.3 for chat, reasoning for hard tasks, Codex for coding","Connect plugins for your apps and use Deep Research for sourced reports"],
-  plans:[{label:"Shared Account — 1 Month · 20-Day Warranty", t:"Shared", s:"20-Day Warranty · 1 Month", price:649, note:"1 Month · Shared · 20-Day Warranty", warranty:"20-Day Replacement / Warranty"},
-         {label:"Shared Account — 1 Month · 25-Day Warranty", t:"Shared", s:"25-Day Warranty · 1 Month", badge:"Extended Warranty", price:749, note:"1 Month · Shared · 25-Day Warranty", warranty:"25-Day Replacement / Warranty"},
-         {label:"Private Account — 1 Month · 20-Day Warranty", t:"Private", s:"20-Day Warranty · 1 Month", price:2799, note:"1 Month · Private · 20-Day Warranty", warranty:"20-Day Replacement / Warranty"},
-         {label:"Private Account — 1 Month · 25-Day Warranty", t:"Private", s:"25-Day Warranty · 1 Month", badge:"Extended Warranty", price:3499, note:"1 Month · Private · 25-Day Warranty", warranty:"25-Day Replacement / Warranty"}],
-  warranty:"20-Day / 25-Day Replacement / Warranty" },
+  plans:[{label:"Shared Account — 1 Month · 20-Day Warranty", t:"Shared", s:"20-Day Warranty · 1 Month", price:599, oldPrice:649, note:"1 Month · Shared · 20-Day Warranty", warranty:"20-Day Replacement / Warranty"},
+         {label:"Private Account — 1 Month · 20-Day Warranty", t:"Private", s:"20-Day Warranty · 1 Month", price:2499, oldPrice:2799, note:"1 Month · Private · 20-Day Warranty", warranty:"20-Day Replacement / Warranty"}],
+  warranty:"20-Day Replacement / Warranty" },
 
 { id:"capcut", name:"CapCut Pro", cat:"Video Editing", cats:["design","video"], accent:"#0891b2",
   logo:"data:image/jpeg;base64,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", logoName:"CapCut Pro", dark:false, tag:"Best Seller", access:"Private Account · 2 Devices",
@@ -724,12 +757,12 @@ var TOOLS = [
   desc:"The editor behind most viral short-form video. Pro removes watermarks and unlocks every premium effect and template. Ultra plans add the new Seedance 2.6 AI video model with a large AI-credit balance for generation and smart tools.",
   features:["Ultra plans: NEW Seedance 2.6 AI video generation model","All premium effects, transitions, filters and templates","Auto captions and AI captions in multiple languages","AI background removal, retouch and body effects","4K export with no watermark","Works on Android, iOS and PC — 2 devices"],
   setup:["Sign in on up to 2 devices (phone + PC works great)","Ultra users: generate clips with Seedance 2.6, then edit in CapCut","Export in 4K, watermark-free, ready to post"],
-  plans:[{label:"500 AI Credits — 1 Month", t:"500", s:"AI Credits · 1 Month · Private", price:449, note:"1 Month · 500 Credits"},
-         {label:"1,600 AI Credits — 1 Month", t:"1,600", s:"AI Credits · 1 Month · Private", badge:"Best Value", price:749, note:"1 Month · 1,600 Credits"},
-         {label:"CapCut Pro Ultra Seedance 2.6 — 18,000 AI Credits", t:"Ultra · 18,000", s:"Seedance 2.6 · AI Credits · Private", badge:"Seedance 2.6", price:3699, note:"Ultra Seedance 2.6 · 18,000 Credits", warranty:"25-Day Replacement / Warranty",
+  plans:[{label:"500 AI Credits — 1 Month", t:"500", s:"AI Credits · 1 Month · Private", price:399, oldPrice:449, note:"1 Month · 500 Credits"},
+         {label:"1,600 AI Credits — 1 Month", t:"1,600", s:"AI Credits · 1 Month · Private", badge:"Best Value", price:699, oldPrice:749, note:"1 Month · 1,600 Credits"},
+         {label:"CapCut Pro Ultra Seedance 2.6 — 18,000 AI Credits", t:"Ultra · 18,000", s:"Seedance 2.6 · AI Credits · Private", badge:"Seedance 2.6", price:3499, oldPrice:3699, note:"Ultra Seedance 2.6 · 18,000 Credits", warranty:"25-Day Replacement / Warranty",
           summary:"Ultra plan with the new Seedance 2.6 AI video model and 18,000 AI credits, plus all CapCut Pro premium editing features.",
           features:["NEW Seedance 2.6 AI Video Generation","18,000 AI Credits","All Premium Effects & Templates","Auto Captions & AI Captions","Background Removal & Changer","4K Export · No Watermark","25-Day Replacement / Warranty"]},
-         {label:"CapCut Pro Ultra Seedance 2.6 — 53,486 AI Credits", t:"Ultra · 53,486", s:"Seedance 2.6 · AI Credits · 2 Devices", badge:"Seedance 2.6", price:10499, note:"Ultra Seedance 2.6 · 53,486 Credits · 2 Devices", warranty:"25-Day Replacement / Warranty",
+         {label:"CapCut Pro Ultra Seedance 2.6 — 53,486 AI Credits", t:"Ultra · 53,486", s:"Seedance 2.6 · AI Credits · 2 Devices", badge:"Seedance 2.6", price:9999, oldPrice:10499, note:"Ultra Seedance 2.6 · 53,486 Credits · 2 Devices", warranty:"25-Day Replacement / Warranty",
           summary:"Top Ultra plan with the new Seedance 2.6 AI video model and 53,486 AI credits, 2-device login, plus all CapCut Pro premium editing features.",
           features:["NEW Seedance 2.6 AI Video Generation","53,486 AI Credits","2 Devices Login Supported","All Premium Effects & Templates","Auto Captions & AI Captions","Background Removal & Changer","4K Export · No Watermark","25-Day Replacement / Warranty"]}],
   warranty:"25-Day Replacement / Warranty" },
@@ -741,12 +774,15 @@ var TOOLS = [
   desc:"Kuaishou's Kling is one of the strongest AI video generators, now with the new Kling 4.5 model: sharper detail, smoother realistic motion, consistent characters and real camera direction. Higher plans unlock more credits, longer clips and faster, higher-quality rendering.",
   features:["NEW Kling 4.5 model — sharper detail and smoother motion","Text-to-video and image-to-video in HD / 1080p","Camera control — pan, tilt, zoom and tracking shots","Elements keep the same character across scenes","AI lip-sync for talking characters","Motion brush to direct exactly what moves"],
   setup:["Choose credits by how much you generate each month","Write a prompt or upload a start image","Direct the camera, generate, then extend the best clips"],
-  plans:[{label:"Standard — 800 Credits", t:"Standard", s:"800 Credits", price:1899, note:"Standard · 800 Credits"},
-         {label:"Standard — 1,000 Credits", t:"Standard", s:"1,000 Credits", price:2199, note:"Standard · 1,000 Credits"},
-         {label:"Standard — 1,400 Credits", t:"Standard", s:"1,400 Credits", price:2799, note:"Standard · 1,400 Credits"},
-         {label:"Pro — 3,000 Credits", t:"Pro", s:"3,000 Credits · Faster Rendering", price:5599, note:"Pro · 3,000 Credits"},
-         {label:"Pro — 3,400 Credits", t:"Pro", s:"3,400 Credits · Faster Rendering", price:6199, note:"Pro · 3,400 Credits"},
-         {label:"Premier — 8,900 Credits", t:"Premier", s:"8,900 Credits · Top Tier", badge:"Best Value", price:14899, note:"Premier · 8,900 Credits"}],
+  plans:[{label:"Standard — 800 Credits", t:"Standard", s:"800 Credits", price:1799, oldPrice:1899, note:"Standard · 800 Credits"},
+         {label:"Standard — 1,000 Credits", t:"Standard", s:"1,000 Credits", price:1999, oldPrice:2199, note:"Standard · 1,000 Credits"},
+         {label:"Standard — 1,400 Credits", t:"Standard", s:"1,400 Credits", price:2499, oldPrice:2799, note:"Standard · 1,400 Credits"},
+         {label:"Pro — 3,000 Credits", t:"Pro", s:"3,000 Credits · Faster Rendering", price:5399, oldPrice:5599, note:"Pro · 3,000 Credits"},
+         {label:"Pro — 3,400 Credits", t:"Pro", s:"3,400 Credits · Faster Rendering", price:5999, oldPrice:6199, note:"Pro · 3,400 Credits"},
+         {label:"Pro — 3,700 Credits", t:"Pro", s:"3,700 Credits · Faster Rendering", price:6599, oldPrice:6699, note:"Pro · 3,700 Credits"},
+         {label:"Pro — 4,400 Credits", t:"Pro", s:"4,400 Credits · Faster Rendering", price:7599, oldPrice:7799, note:"Pro · 4,400 Credits"},
+         {label:"Premier — 8,350 Credits", t:"Premier", s:"8,350 Credits · Top Tier", price:12599, oldPrice:12899, note:"Premier · 8,350 Credits"},
+         {label:"Premier — 8,900 Credits", t:"Premier", s:"8,900 Credits · Top Tier", badge:"Best Value", price:14599, oldPrice:14899, note:"Premier · 8,900 Credits"}],
   warranty:"20-Day Replacement / Warranty" },
 
 { id:"veo", name:"Veo 3 Ultra", cat:"AI Video", cats:["video"], accent:"#4285f4",
@@ -756,7 +792,7 @@ var TOOLS = [
   desc:"Google's Veo 3 is famous for one thing: it generates the sound too — dialogue, effects and ambience in the same clip. Ultra access gives you the highest generation limits for serious output.",
   features:["Native audio — dialogue, sound effects and ambience","Ultra-realistic people, physics and lighting","Image-to-video with Ingredients for consistency","First & last frame control for exact start and end shots","Scene extension to build longer sequences","Fast generation for high-volume creators"],
   setup:["We set up your extension-based access","Describe the scene, camera and exact dialogue","Generate, pick the best take, extend if needed"],
-  plans:[{label:"45,000 AI Credits — 1 Month", t:"45,000", s:"AI Credits · 1 Month · Extension", price:1199, note:"1 Month · 45,000 Credits"}],
+  plans:[{label:"45,000 AI Credits — 1 Month", t:"45,000", s:"AI Credits · 1 Month · Extension", price:999, oldPrice:1199, note:"1 Month · 45,000 Credits"}],
   warranty:"25-Day Replacement / Warranty" },
 
 { id:"grok", name:"Grok Premium", cat:"AI Chat", cats:["chat","video"], accent:"#0ea5e9",
@@ -766,7 +802,7 @@ var TOOLS = [
   desc:"xAI's Grok answers with real-time data from X and the web, thinks through hard problems, and generates images and video. Premium gives 4× the usage of the free tier with faster responses.",
   features:["4× more usage than free, faster responses","Real-time web and X search for live topics","Think & DeepSearch modes for deeper reasoning","Grok Imagine — AI image and video generation","Voice mode, file analysis and image understanding","Cloud agents, tasks and automations"],
   setup:["Sign in and start chatting with the flagship model","Turn on Think for research-grade answers","Generate images and clips with Grok Imagine"],
-  plans:[{label:"Premium Access (4× Usage) — 30 Days", price:3799, note:"30 Days"}],
+  plans:[{label:"Premium Access (4× Usage) — 30 Days", price:3499, oldPrice:3799, note:"30 Days"}],
   warranty:"20-Day Replacement / Warranty" },
 
 { id:"elevenlabs", name:"ElevenLabs Creator", cat:"Voice & Audio", cats:["voice"], accent:"#f59e0b",
@@ -776,7 +812,7 @@ var TOOLS = [
   desc:"The most realistic AI voices available. Clone a voice from a short sample or pick from thousands of voices in 29+ languages, then produce studio-quality narration, dubbing and sound effects.",
   features:["131,000 AI credits — around 100 minutes of speech","Eleven v3 expressive voices with emotion & audio tags","Instant voice cloning and voice design from text","29+ languages with authentic accents","Dubbing that keeps the original speaker's voice","Studio projects, AI sound effects and music tools"],
   setup:["Log in to your dedicated Creator account","Clone your voice or choose from the voice library","Generate, download studio-grade audio, edit anywhere"],
-  plans:[{label:"Creator — 131,000 Credits", price:3299, note:"131,000 Credits"}],
+  plans:[{label:"Creator — 131,000 Credits", price:2999, oldPrice:3299, note:"131,000 Credits"}],
   warranty:"20-Day Replacement / Warranty" },
 
 { id:"heygen", name:"HeyGen Creator", cat:"AI Video · Avatars", cats:["video","voice"], accent:"#7c5cff",
@@ -786,7 +822,7 @@ var TOOLS = [
   desc:"Turn a script into a studio video with a lifelike AI presenter — no camera, no filming. Create your own digital twin, or translate existing videos into 175+ languages with matching lip-sync.",
   features:["600 credits on the Creator plan","Avatar IV — 1,000+ avatars or your own digital twin","Text-to-video with natural gestures and expressions","Photo avatars and voice cloning / mirroring","Video translation in 175+ languages with lip-sync","Auto captions, brand kit and 1080p exports, no watermark"],
   setup:["Pick an avatar or create your digital twin","Paste your script and choose a voice","Generate and download a ready-to-post video"],
-  plans:[{label:"Creator — 600 Credits · 1 Month", price:4749, note:"1 Month · 600 Credits"}],
+  plans:[{label:"Creator — 600 Credits · 1 Month", price:4499, oldPrice:4749, note:"1 Month · 600 Credits"}],
   warranty:"20-Day Replacement / Warranty" },
 
 { id:"higgsfield", name:"Higgsfield AI", cat:"AI Video", cats:["video"], accent:"#65a30d",
@@ -796,7 +832,7 @@ var TOOLS = [
   desc:"Higgsfield is built for camera movement: crash zooms, orbit shots, dolly moves and viral effects applied to your images and clips, with strong character consistency across scenes.",
   features:["610 AI credits on the Premium plan","50+ professional camera-motion presets","Image-to-video with character consistency","Soul image generation for fashion & character shots","Speak lip-sync and viral visual effects in one click","Fast, watermark-free HD exports"],
   setup:["Upload a photo or generate a start frame","Apply a camera preset or effect","Render and post — built for Reels and TikTok"],
-  plans:[{label:"Premium — 610 Credits · 1 Month", price:7699, note:"1 Month · 610 Credits"}],
+  plans:[{label:"Premium — 610 Credits · 1 Month", price:7499, oldPrice:7699, note:"1 Month · 610 Credits"}],
   warranty:"20-Day Replacement / Warranty" },
 
 { id:"adobe", name:"Adobe Creative Cloud", cat:"Editing & Design", cats:["design"], accent:"#7c6cf0",
@@ -806,7 +842,7 @@ var TOOLS = [
   desc:"The complete Adobe suite for a full year: Photoshop and Illustrator for design, Premiere Pro and After Effects for video, Lightroom for photos, Acrobat Pro for PDFs — plus Firefly-powered generative tools inside the apps.",
   features:["Photoshop, Illustrator, Lightroom and InDesign","Premiere Pro, After Effects, Media Encoder, Animate","Firefly AI — Generative Fill, Expand & Remove","Premiere AI — auto captions, Enhance Speech, Generative Extend","Audition, XD, Dreamweaver and Adobe Express","Acrobat Pro, Adobe Fonts and 100 GB cloud"],
   setup:["Install Creative Cloud on Windows or Mac","Download only the apps you need","Sign in and work — files sync to 100 GB cloud"],
-  plans:[{label:"All Apps — 1 Year", price:2499, note:"12 Months · All Apps"}],
+  plans:[{label:"All Apps — 1 Year", price:2199, oldPrice:2499, note:"12 Months · All Apps"}],
   warranty:"Full Replacement / Warranty Support" },
 
 { id:"envato", name:"Envato Elements", cat:"Editing & Design", cats:["design"], accent:"#82b541",
@@ -816,7 +852,7 @@ var TOOLS = [
   desc:"One subscription, unlimited downloads: video templates, stock footage, music, sound effects, graphics, fonts and web templates — all covered by a commercial license for client work.",
   features:["Unlimited downloads for the full month","Premiere Pro, After Effects and DaVinci templates","4K stock footage, photos, graphics, 3D and fonts","Royalty-free music and sound effects","Presentation, web and social-media templates","Commercial license on everything you register"],
   setup:["Search the library for your project type","Download and register the license","Use in client and commercial work with confidence"],
-  plans:[{label:"Core Plan — 1 Month", price:2599, note:"1 Month · Unlimited"}],
+  plans:[{label:"Core Plan — 1 Month", price:2299, oldPrice:2599, note:"1 Month · Unlimited"}],
   warranty:"25-Day Replacement / Warranty" },
 
 { id:"semrush", name:"Semrush", cat:"SEO & Growth", cats:["seo"], accent:"#ff642d",
@@ -826,7 +862,7 @@ var TOOLS = [
   desc:"The industry-standard SEO platform. Research keywords, spy on competitors' traffic and ads, audit your site's technical health and track rankings daily — the toolkit agencies charge clients for.",
   features:["Keyword Magic Tool with difficulty and intent data","Competitor domain, traffic and keyword-gap analysis","Backlink audit and link-building opportunities","Site Audit, on-page SEO checker and content tools","Daily position tracking by country and city","Advertising, social and AI-visibility research tools"],
   setup:["We set up your extension-based access","Enter any domain to see its traffic and keywords","Build your keyword plan and track rankings daily"],
-  plans:[{label:"Extension Access — 1 Month", price:699, note:"1 Month"}],
+  plans:[{label:"Extension Access — 1 Month", price:599, oldPrice:699, note:"1 Month"}],
   warranty:"25-Day Replacement / Warranty" },
 
 { id:"vidiq", name:"vidIQ", cat:"SEO & Growth", cats:["seo"], accent:"#00a4ef",
@@ -836,8 +872,8 @@ var TOOLS = [
   desc:"vidIQ sits inside YouTube Studio and tells you exactly what to make next: keyword scores, competitor alerts, AI-generated ideas and scripts, and audits of your titles, tags and thumbnails.",
   features:["Keyword research with SEO score and competition data","AI Coach for video ideas, titles and scripts","AI thumbnail generator and thumbnail scoring","Competitor tracking, outlier videos and trend alerts","Channel audit with CTR and retention insights","Best time to publish for your audience"],
   setup:["Activated privately on your own email","Connect your channel and install the extension","Follow the AI Coach plan for every upload"],
-  plans:[{label:"Boost — 2,000 AI Credits · 1 Month", t:"Boost", s:"2,000 AI Credits · 1 Month", price:849, note:"1 Month · Boost"},
-         {label:"Max — 6,000 AI Credits · 1 Month", t:"Max", s:"6,000 AI Credits · 1 Month", badge:"Best Value", price:1499, note:"1 Month · Max"}],
+  plans:[{label:"Boost — 2,000 AI Credits · 1 Month", t:"Boost", s:"2,000 AI Credits · 1 Month", price:749, oldPrice:849, note:"1 Month · Boost"},
+         {label:"Max — 6,000 AI Credits · 1 Month", t:"Max", s:"6,000 AI Credits · 1 Month", badge:"Best Value", price:1249, oldPrice:1499, note:"1 Month · Max"}],
   warranty:"25-Day Replacement / Warranty" },
 
 { id:"youtube", name:"YouTube Premium", cat:"Streaming", cats:["streaming"], accent:"#ff2e3f",
@@ -847,7 +883,7 @@ var TOOLS = [
   desc:"YouTube without the interruptions. Premium removes ads across all of YouTube, keeps videos playing in the background, lets you download for offline viewing, and includes YouTube Music Premium for ad-free music.",
   features:["Ad-free videos across all of YouTube","Background play and picture-in-picture","Downloads and smart downloads for offline viewing","Enhanced-bitrate 1080p Premium on supported videos","YouTube Music Premium included","Works on phone, tablet, TV and web"],
   setup:["Share the email you want Premium activated on","We activate 1 month of YouTube Premium on your mail","Sign in and enjoy ad-free YouTube everywhere"],
-  plans:[{label:"1 Month — On Your Email · 25-Day Warranty", price:499, note:"1 Month · On Your Email · 25-Day Warranty"}],
+  plans:[{label:"1 Month — On Your Email · 25-Day Warranty", price:449, oldPrice:499, note:"1 Month · On Your Email · 25-Day Warranty"}],
   warranty:"25-Day Replacement / Warranty" },
 
 { id:"nordvpn", name:"NordVPN", cat:"VPN & Privacy", cats:["vpn"], accent:"#4687ff",
@@ -919,8 +955,22 @@ function fmt(n){ return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
 function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
 function orderLink(tool, plan){
   var msg = "Hi Smart Digital Tools! I want to order " + tool.name + " — " + plan.label +
-            " for PKR " + fmt(plan.price) + ". Please share the payment details.";
+            " for PKR " + fmt(plan.price) +
+            (plan.oldPrice ? " (Quaid-e-Azam Day limited-time offer, was PKR " + fmt(plan.oldPrice) + ")" : "") +
+            ". Please share the payment details.";
   return WA + encodeURIComponent(msg);
+}
+/* Today's offer price with the regular price struck through beside it. */
+function priceInner(oldPrice, value){
+  return "<small>PKR</small> " +
+    (oldPrice ? '<s class="old-price"><span class="sr-only">was PKR </span>' + fmt(oldPrice) +
+                '</s> <span class="sr-only">now PKR </span>' : "") +
+    fmt(value);
+}
+function priceHTML(plan){ return priceInner(plan.oldPrice, plan.price); }
+function payLabelHTML(tool, plan){
+  return (tool.plans.length > 1 ? "Selected plan" : "Price") +
+    (plan.oldPrice ? ' · <span class="offer-word">Quaid-e-Azam Day offer</span>' : "");
 }
 function defaultPlanIndex(tool){
   for(var i = 0; i < tool.plans.length; i++){ if(!tool.plans[i].outOfStock) return i; }
@@ -965,14 +1015,20 @@ function planPickerHTML(tool, selected){
       '" role="radio" aria-checked="' + (i === selected && !p.outOfStock) + '"' +
       (p.outOfStock ? ' disabled aria-disabled="true"' : "") +
       ' data-plan-tool="' + tool.id + '" data-plan-index="' + i + '"' +
-      ' aria-label="' + esc(p.label) + ", PKR " + fmt(p.price) + (p.outOfStock ? ", out of stock" : "") + '">' +
+      ' aria-label="' + esc(p.label) +
+        (p.oldPrice ? ", Quaid-e-Azam Day offer, was PKR " + fmt(p.oldPrice) + ", now PKR " + fmt(p.price)
+                    : ", PKR " + fmt(p.price)) +
+        (p.outOfStock ? ", out of stock" : "") + '">' +
       '<span class="po-main"><span class="po-radio">' + planTick + '</span>' +
       '<span class="po-text"><span class="po-title">' + esc(p.t || p.label) + "</span>" +
       '<span class="po-sub">' + esc(p.s || p.note) + "</span>" +
       (p.outOfStock ? '<span class="po-badge po-stock">Out of Stock</span>'
-        : (p.badge ? '<span class="po-badge">' + esc(p.badge) + "</span>" : "")) +
+        : ((p.badge || p.oldPrice) ? '<span class="po-badge">' +
+            esc(p.badge || "Quaid Day Offer") + "</span>" : "")) +
       "</span></span>" +
-      '<span class="po-price"><small>PKR</small>' + fmt(p.price) + "</span>" +
+      '<span class="po-price' + (p.oldPrice ? " has-old" : "") + '"><small>PKR</small>' +
+        (p.oldPrice ? '<s class="po-old">' + fmt(p.oldPrice) + "</s>" : "") +
+        '<span class="po-new">' + fmt(p.price) + "</span></span>" +
       '<span class="po-chev" aria-hidden="true">' + planChev + "</span>" +
       (warrantyText(tool, p)
         ? '<span class="po-more">' + shield + esc(warrantyText(tool, p)) + "</span>" : "") +
@@ -1033,8 +1089,8 @@ function cardHTML(tool){
       '<ul class="feats">' + feats + "</ul>" +
       selector +
       planDetailHTML(tool, plan) +
-      '<div class="price-row"><span class="pay-label">' + (tool.plans.length > 1 ? "Selected plan" : "Price") + '</span>' +
-      '<span class="price"><small>PKR</small> ' + fmt(plan.price) + "</span>" +
+      '<div class="price-row"><span class="pay-label">' + payLabelHTML(tool, plan) + '</span>' +
+      '<span class="price">' + priceHTML(plan) + "</span>" +
       '<span class="duration">' + esc(plan.note) + "</span></div>" +
       warrantyChipHTML(tool, plan) +
     "</div>" +
@@ -1137,11 +1193,11 @@ function render(animate){
   grid.querySelectorAll(".tool").forEach(function(card, i){ watchEntrance(card, animate, i); });
 }
 
-function animatePrice(el, from, to){
+function animatePrice(el, from, to, oldPrice){
   var token = (el._priceToken || 0) + 1;
   el._priceToken = token;
   if(reduced || from === to || !window.requestAnimationFrame){
-    el.innerHTML = "<small>PKR</small> " + fmt(to); return;
+    el.innerHTML = priceInner(oldPrice, to); return;
   }
   var start = null, dur = 480;
   function step(ts){
@@ -1149,7 +1205,7 @@ function animatePrice(el, from, to){
     if(!start) start = ts;
     var t = Math.min((ts - start) / dur, 1);
     var eased = 1 - Math.pow(1 - t, 3);
-    el.innerHTML = "<small>PKR</small> " + fmt(Math.round(from + (to - from) * eased));
+    el.innerHTML = priceInner(oldPrice, Math.round(from + (to - from) * eased));
     if(t < 1) requestAnimationFrame(step);
   }
   requestAnimationFrame(step);
@@ -1170,7 +1226,9 @@ function selectPlan(tool, index){
   var card = grid.querySelector('[data-id="' + tool.id + '"]');
   if(card){
     var priceEl = card.querySelector(".price");
-    animatePrice(priceEl, prevPlan.price, plan.price);
+    animatePrice(priceEl, prevPlan.price, plan.price, plan.oldPrice);
+    var payLabel = card.querySelector(".pay-label");
+    if(payLabel) payLabel.innerHTML = payLabelHTML(tool, plan);
     if(!reduced){ priceEl.classList.remove("pop"); void priceEl.offsetWidth; priceEl.classList.add("pop"); }
     var durEl = card.querySelector(".duration");
     durEl.textContent = plan.note; flipChip(durEl);
@@ -1186,7 +1244,9 @@ function selectPlan(tool, index){
   }
   var modalPrice = document.getElementById("modal-price");
   if(modalPrice && backdrop.classList.contains("open")){
-    animatePrice(modalPrice, prevPlan.price, plan.price);
+    animatePrice(modalPrice, prevPlan.price, plan.price, plan.oldPrice);
+    var modalPayLabel = document.getElementById("modal-pay-label");
+    if(modalPayLabel) modalPayLabel.innerHTML = payLabelHTML(tool, plan);
     if(!reduced){ modalPrice.classList.remove("pop"); void modalPrice.offsetWidth; modalPrice.classList.add("pop"); }
     var modalNote = document.getElementById("modal-note");
     modalNote.textContent = plan.note; flipChip(modalNote);
@@ -1304,10 +1364,10 @@ function openModal(id){
       '<div class="modal-foot"><div>' +
         planPickerHTML(tool, sel) +
         '<div id="modal-plan-detail">' + modalPlanDetailHTML(plan) + "</div>" +
-        '<div class="price-row" style="margin-bottom:8px"><span class="pay-label">' +
-          (tool.plans.length > 1 ? "Selected plan" : "Price") + '</span>' +
-          '<span class="price" id="modal-price"><small>PKR</small> ' +
-          fmt(plan.price) + '</span><span class="duration" id="modal-note">' + esc(plan.note) + "</span></div>" +
+        '<div class="price-row" style="margin-bottom:8px"><span class="pay-label" id="modal-pay-label">' +
+          payLabelHTML(tool, plan) + '</span>' +
+          '<span class="price" id="modal-price">' + priceHTML(plan) +
+          '</span><span class="duration" id="modal-note">' + esc(plan.note) + "</span></div>" +
         warrantyChipHTML(tool, plan, "modal-warranty") +
       "</div>" + orderControlHTML(tool, plan, 'id="modal-order"') + "</div>" +
     "</div>";
@@ -1330,7 +1390,8 @@ document.addEventListener("keydown", function(e){
 });
 
 /* ---------- marquee ---------- */
-var names = TOOLS.map(function(t){ return t.name; }).concat(["Warranty Included", "Order on WhatsApp"]);
+var names = ["🇵🇰 Quaid-e-Azam Day Offer — Aaj Raat 11:59 Tak"].concat(
+  TOOLS.map(function(t){ return t.name; })).concat(["Warranty Included", "Order on WhatsApp"]);
 var seq = names.map(function(n){ return "<span>" + esc(n) + "</span>"; }).join("");
 document.getElementById("marquee-track").innerHTML = seq + seq;
 
